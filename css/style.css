@@ -1,0 +1,39 @@
+body {
+font-size: 120%;
+}
+
+ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    background-color:wheat;
+    overflow: hidden;
+}
+
+ul li {
+  float: left;
+}
+
+ul li a {
+  display: block;
+  color: black;
+  text-align: center;
+  padding: 14px 16px;
+  text-decoration: none;
+}
+
+.tekst-container {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding: 20px;
+}
+
+.tekst-container p {
+    width: 70%;
+    padding: 20px;
+    margin: 0;
+    box-sizing: border-box;
+    border: 1px solid black;
+    border-radius: 10px;
+}

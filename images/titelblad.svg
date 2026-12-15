@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg width="100%" height="100%" viewBox="0 0 429 344" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xml:space="preserve" xmlns:affinity="https://www.affinity.studio/" style="fill-rule:evenodd;clip-rule:evenodd;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:1.5;">
+    <g transform="matrix(1,0,0,1,-1814.5,-641.5)">
+        <g transform="matrix(1,0,0,1,-1030,318)">
+            <path d="M2855,326L3125,339L3115,436L3111,447L3108,457L3111,464L3113,475L3090,665L2847,645L2855,326Z" style="fill:none;stroke:black;stroke-width:5px;"/>
+            <path d="M3115,472L3112,463L3110,454L3114,443L3119,436L3138,425L3158,420C3158,420 3171.482,423.799 3174,424C3176.518,424.201 3190.166,434.719 3192,437C3193.834,439.281 3204,453 3204,453C3204,453 3207.302,468.735 3207,471C3206.698,473.265 3205,489 3205,489L3194,501L3177,509L3157,506L3141,500L3126,488L3115,472Z" style="fill:none;stroke:black;stroke-width:5px;"/>
+            <path d="M3139,486L3174,487" style="fill:none;stroke:black;stroke-width:5px;"/>
+            <path d="M3135,474L3183,475" style="fill:none;stroke:black;stroke-width:5px;"/>
+            <path d="M3131,462L3166,462" style="fill:none;stroke:black;stroke-width:5px;"/>
+            <path d="M3130,455L3179,455" style="fill:none;stroke:black;stroke-width:5px;"/>
+            <path d="M3176,510L3249,565L3260,570L3267,568L3271,562L3271,552L3265,543L3200,498L3176,510" style="fill:none;stroke:black;stroke-width:5px;"/>
+            <path d="M2906,416L2979,425L2975,416L2964,407L2949,403L2936,403L2922,406L2913,409L2906,416Z" style="fill:none;stroke:black;stroke-width:5px;"/>
+            <path d="M2935,381L2943,387L2949,386L2956,382L2963,375L2963,365L2956,359L2942,356L2936,361L2931,373L2935,381" style="fill:none;stroke:black;stroke-width:5px;"/>
+            <g transform="matrix(3.367395,0.455009,-0.455009,3.367395,-6602.525895,-2328.910699)">
+                <text x="2871.888px" y="443.938px" style="font-family:'Baskerville', serif;font-size:12px;">Het inte<tspan style="letter-spacing:0.32px">r</tspan><tspan style="letter-spacing:-0.32px">n</tspan>et</text>
+                <text x="2871.888px" y="457.666px" style="font-family:'Baskerville', serif;font-size:12px;">waarin pri<tspan style="letter-spacing:-0.12px">v</tspan><tspan style="letter-spacing:0.12px">a</tspan>cy</text>
+                <text x="2871.888px" y="471.395px" style="font-family:'Baskerville', serif;font-size:12px;">telt...</text>
+            </g>
+        </g>
+    </g>
+</svg>

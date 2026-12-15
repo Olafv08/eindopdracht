@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg width="100%" height="100%" viewBox="0 0 304 182" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xml:space="preserve" xmlns:affinity="https://www.affinity.studio/" style="fill-rule:evenodd;clip-rule:evenodd;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:1.5;">
+    <g transform="matrix(1,0,0,1,-310.5,-238.5)">
+        <g transform="matrix(1,0,0,1,-2683,63)">
+            <path d="M3094,356L3111,353L3133,352L3184,352L3202,354L3220,355L3094,356Z" style="fill:none;stroke:black;stroke-width:3px;"/>
+            <path d="M3144,350L3144,353L3158,353L3157,316L3143,316L3144,350Z" style="stroke:black;stroke-width:3px;"/>
+            <path d="M3157,315L3158,351" style="fill:none;stroke:black;stroke-width:3px;"/>
+            <path d="M3145,297L3148,293L3155,293L3159,296L3154,303L3147,302L3145,297Z" style="fill:rgb(128,128,128);stroke:black;stroke-width:3px;"/>
+            <path d="M3048,308L3080,312L3114,313L3217,314L3272,312L3288,304L3294,290L3295,277L3295,208L3286,195L3274,190L3256,186L3239,182L3180,178L3073,178L3039,180L3017,185L3005,197L2996,218L2998,257L2999,281L3006,296L3013,302L3028,308L3048,308Z" style="stroke:black;stroke-width:5px;"/>
+            <path d="M3150,219L3156,225L3160,231L3159,242L3157,251L3153,255" style="fill:none;stroke:black;stroke-width:5px;"/>
+            <path d="M3020,284L3275,293L3275,201L3021,196L3020,284Z" style="fill:white;stroke:black;stroke-width:3px;"/>
+            <path d="M3119,251L3127,259L3136,259L3151,257L3157,251L3160,239L3160,233L3156,226L3151,218L3143,217L3127.527,215.622L3120,221L3117,225L3115,232L3115,239L3116,245L3119,251Z" style="fill:rgb(208,49,58);stroke:black;stroke-width:5px;"/>
+            <path d="M3082,234L3100,221L3121,215L3142,217L3169,220L3187,228L3195,235L3183,248L3171,252L3157,257L3138,259L3122,258L3109,254L3098,248L3087,240L3082,234Z" style="fill:none;stroke:black;stroke-width:5px;"/>
+            <path d="M3136,232L3131,236L3133,243L3140,244L3143,236L3140,232L3132.131,239.959L3141.438,240.166L3137.375,234.655" style="fill:none;stroke:black;stroke-width:5px;"/>
+        </g>
+    </g>
+</svg>

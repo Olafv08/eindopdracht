@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg width="100%" height="100%" viewBox="0 0 474 444" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xml:space="preserve" xmlns:affinity="https://www.affinity.studio/" style="fill-rule:evenodd;clip-rule:evenodd;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:1.5;">
+    <g transform="matrix(1,0,0,1,-277.5,-984.5)">
+        <g>
+            <g transform="matrix(1,0,0,1,-2481,-1187)">
+                <path d="M2761,2282L2761,2322L2797,2322L2797,2280L2761,2282Z" style="stroke:black;stroke-width:5px;"/>
+            </g>
+            <g transform="matrix(1,0,0,1,-2481,-1187)">
+                <path d="M2804,2346L2844,2347L2845,2381L2805,2381L2804,2346Z" style="stroke:black;stroke-width:5px;"/>
+            </g>
+            <g transform="matrix(1,0,0,1,-2481,-1187)">
+                <path d="M2989,2519L3098,2516L3114,2545L3138,2545" style="fill:none;stroke:black;stroke-width:5px;"/>
+            </g>
+            <g transform="matrix(1,0,0,1,-2481,-1187)">
+                <path d="M3085,2457L3115,2459L3115,2499L3083,2498L3085,2457Z" style="stroke:black;stroke-width:5px;"/>
+            </g>
+            <g transform="matrix(1,0,0,1,-2481,-1187)">
+                <path d="M3052,2404L3082,2407L3078,2438L3051,2439L3052,2404Z" style="stroke:black;stroke-width:5px;"/>
+            </g>
+            <g transform="matrix(1,0,0,1,-2481,-1187)">
+                <path d="M3045,2355L3091,2355L3123,2317L3189,2323" style="fill:none;stroke:black;stroke-width:5px;"/>
+            </g>
+            <g transform="matrix(1,0,0,1,-2481,-1187)">
+                <path d="M2927,2567L2931,2464L2904,2458L2918,2308L2880,2250L2862,2264L2856,2276L2851,2291L2851,2301L2853,2314L2857,2332L2867,2348L2875,2360L2881,2378L2877,2400L2873,2418L2863,2439L2854,2455L2840,2483L2831,2504L2825,2524L2821,2549L2818,2571L2824,2589L2837,2604L2857,2613L2875,2611L2894,2600L2912,2585L2927,2567Z" style="fill:url(#_Linear1);stroke:black;stroke-width:5px;"/>
+            </g>
+            <g transform="matrix(1,0,0,1,-2480,-1187)">
+                <path d="M2948,2556L2947,2451L2922,2440L2933,2298L2900,2245L2936,2242L2978,2245L3011,2252L3023,2261L3033,2280L3039,2303L3042,2320L3040,2336L3029,2374L3019,2405L3007,2443L2994,2476L2978,2505L2963,2532L2948,2556Z" style="fill:url(#_Linear2);stroke:black;stroke-width:5px;"/>
+            </g>
+            <g transform="matrix(1,0,0,1,-2481,-1187)">
+                <path d="M2882,2174L2875,2186L2871,2202L2876,2217L2888,2223L2902,2213L2908,2198L2910,2186L2903,2178L2894,2176L2882,2174" style="stroke:black;stroke-width:5px;"/>
+            </g>
+            <g transform="matrix(1,0,0,1,-2481,-1187)">
+                <path d="M2934,2196L2936,2185L2943,2180L2950,2184L2953,2191L2954,2198L2951,2208L2941,2217L2931,2213L2931,2204L2936,2185" style="stroke:black;stroke-width:5px;"/>
+            </g>
+            <g transform="matrix(1,0,0,1,-2481,-1187)">
+                <path d="M2970,2195L2979,2189L2987,2193L2986,2202L2977,2213L2968,2211L2968,2203L2970,2195Z" style="stroke:black;stroke-width:5px;"/>
+            </g>
+            <g transform="matrix(1,0,0,1,-2481,-1187)">
+                <path d="M3006,2197L3016,2195L3021,2203L3018,2209L3009,2213L3003,2207L3006,2197Z" style="stroke:black;stroke-width:5px;"/>
+            </g>
+            <g transform="matrix(1,0,0,1,-2481,-1187)">
+                <path d="M3038,2205L3043,2207L3041,2213L3034,2212L3034,2208L3038,2205Z" style="stroke:black;stroke-width:5px;"/>
+            </g>
+            <g transform="matrix(1,0,0,1,-2481,-1187)">
+                <path d="M3225,2308L3213,2305L3207,2311L3204,2325L3209,2332C3209,2332 3217.479,2333.692 3220,2333C3222.521,2332.308 3229,2325 3229,2325L3230,2310L3225,2308Z" style="stroke:black;stroke-width:5px;"/>
+            </g>
+            <g transform="matrix(1,0,0,1,-2481,-1187)">
+                <path d="M3156,2544L3155,2538L3159,2533L3166,2531L3172,2535L3176,2540L3175,2546C3175,2546 3167.571,2552.142 3167,2552C3166.429,2551.858 3159,2547 3159,2547L3156,2544Z" style="stroke:black;stroke-width:5px;"/>
+            </g>
+        </g>
+    </g>
+    <defs>
+        <linearGradient id="_Linear1" x1="0" y1="0" x2="1" y2="0" gradientUnits="userSpaceOnUse" gradientTransform="matrix(113,0,0,363,2818,2431.5)"><stop offset="0" style="stop-color:white;stop-opacity:1"/><stop offset="1" style="stop-color:black;stop-opacity:1"/></linearGradient>
+        <linearGradient id="_Linear2" x1="0" y1="0" x2="1" y2="0" gradientUnits="userSpaceOnUse" gradientTransform="matrix(142,0,0,314,2900,2399)"><stop offset="0" style="stop-color:black;stop-opacity:1"/><stop offset="1" style="stop-color:white;stop-opacity:1"/></linearGradient>
+    </defs>
+</svg>

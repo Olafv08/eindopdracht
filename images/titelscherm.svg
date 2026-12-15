@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg width="100%" height="100%" viewBox="0 0 430 287" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xml:space="preserve" xmlns:affinity="https://www.affinity.studio/" style="fill-rule:evenodd;clip-rule:evenodd;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:1.5;">
+    <g transform="matrix(1,0,0,1,-1796.5,-294.5)">
+        <g>
+            <g transform="matrix(1,0,0,1,-4,-18)">
+                <path d="M2178.25,315C2205.708,315 2228,337.292 2228,364.75L2228,464.25C2228,491.708 2205.708,514 2178.25,514L1852.75,514C1825.292,514 1803,491.708 1803,464.25L1803,364.75C1803,337.292 1825.292,315 1852.75,315L2178.25,315Z" style="fill:none;stroke:black;stroke-width:5px;"/>
+            </g>
+            <rect x="2004" y="496" width="13" height="54" style="stroke:black;stroke-width:5px;"/>
+            <g transform="matrix(3.614937,0,0,3.614937,-4902.607493,-851.29335)">
+                <text x="1857.617px" y="332.644px" style="font-family:'STSongti-TC-Regular', 'Songti TC';font-size:12px;">HET .... INTERNET</text>
+                <text x="1857.617px" y="349.444px" style="font-family:'STSongti-TC-Regular', 'Songti TC';font-size:12px;">WAARIN ... PRIVACY</text>
+                <text x="1857.617px" y="366.244px" style="font-family:'STSongti-TC-Regular', 'Songti TC';font-size:12px;">.... <tspan x="1893.617px " y="366.244px ">T</tspan>ELT <tspan x="1929.617px " y="366.244px ">.</tspan>...</text>
+            </g>
+            <path d="M1949.094,575.129L2072,579L2058,568L2041,558L2025,552L2011,550L2001,551L1976,558L1959,566L1949.094,575.129Z" style="stroke:black;stroke-width:5px;"/>
+        </g>
+    </g>
+</svg>
